@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">KeyVR</string>
+    <string name="vr_subtitle">Оптический VR-контроллер для 4-кнопочного брелока</string>
+    <string name="start_vr">Войти на платформу</string>
+    <string name="grant_camera">Разрешить камеру</string>
+    <string name="continue_without_camera">Начать без камеры</string>
+    <string name="camera_permission_rationale">Камера нужна для отслеживания цветных колпачков брелока и распознавания нажатий в реальном времени.</string>
+    <string name="camera_permission_denied">Доступ к камере отклонён. Вы можете включить его в настройках или использовать экранный пульт для проверки сцены.</string>
+    <string name="open_settings">Открыть настройки</string>
+    <string name="mode_mono">Обычный экран</string>
+    <string name="mode_stereo">Стерео VR</string>
+    <string name="menu_title">KeyVR • Horizon</string>
+    <string name="tab_overview">Обзор</string>
+    <string name="tab_calibration">Калибровка</string>
+    <string name="tab_settings">Настройки</string>
+    <string name="key_white">Белая</string>
+    <string name="key_black">Чёрная</string>
+    <string name="key_pink">Розовая</string>
+    <string name="key_green">Зелёная</string>
+    <string name="key_white_role">Меню Quest 3S</string>
+    <string name="key_black_role">Поворот и трекинг</string>
+    <string name="key_pink_role">Ходьба по лучу</string>
+    <string name="key_green_role">Луч и клик</string>
+    <string name="status_tracking">Брелок отслеживается</string>
+    <string name="status_searching">Поиск брелока в кадре…</string>
+    <string name="status_camera_off">Камера выключена</string>
+    <string name="status_active_lock">Активный трекинг (чёрная)</string>
+    <string name="cd_camera_preview">Предпросмотр камеры с оверлеем трекинга брелока</string>
+    <string name="cd_menu_button">Открыть или закрыть меню Quest 3S</string>
+    <string name="cd_recenter">Центрировать взгляд и меню</string>
+    <string name="cd_toggle_stereo">Переключить режим стерео VR</string>
+    <string name="cd_toggle_pip">Показать или скрыть окно камеры</string>
+    <string name="cd_close">Закрыть</string>
+    <string name="cd_calibration">Открыть калибровку</string>
+    <string name="cd_settings">Открыть настройки</string>
+</resources>

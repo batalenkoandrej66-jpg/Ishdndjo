@@ -1,0 +1,6 @@
+{
+  "name": "KeyVR",
+  "description": "Мобильный VR с оптическим трекингом 4-кнопочного брелока через камеру, стерео-режимом и стеклянным меню в стиле Meta Quest 3S.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
